@@ -135,6 +135,19 @@ def make_layers(d, timeline, W, H, work, tag):
 
 # ---------- background ----------
 def bg_loop(d, W, H, work, tag):
+    if d.get("bg_video"):  # owner's looping 1080x1920 clips (bg/<name>.mp4, fetched by setup.sh)
+        src = os.path.join(ROOT, "bg", d["bg_video"] + ".mp4")
+        out = os.path.join(work, f"{tag}_bgloop.mp4")
+        dark = "eq=brightness=-0.10:saturation=1.0"
+        if H > W:  # 9:16 full frame
+            fc = f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},{dark},fps=30,setsar=1[o]"
+        else:      # 16:9: blurred darkened fill + sharp clip in the centre
+            fc = (f"[0:v]split[a][b];"
+                  f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=30,eq=brightness=-0.22[f];"
+                  f"[b]scale=-2:{H},{dark}[c];[f][c]overlay=(W-w)/2:0,fps=30,setsar=1[o]")
+        run(["ffmpeg", "-y", "-v", "error", "-i", src, "-an", "-filter_complex", fc, "-map", "[o]",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out])
+        return out
     src, y0, y1 = BG[d["bg"]]
     ch = y1 - y0
     out = os.path.join(work, f"{tag}_bgloop.mp4")

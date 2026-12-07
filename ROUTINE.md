@@ -1,7 +1,7 @@
 # Daily Prayer — daily routine (followed by the scheduled task)
 
 Goal: every day, publish one new ~75–80s prayer video (YouTube video + Short, Facebook Reel, Instagram Reel, TikTok) to the Metricool brand **"Daily prayer"**
-(blogId `7942366`, timezone Europe/London) at **06:30 UK time the next morning**.
+(blogId `7942366`, timezone Europe/London) at **07:00 UK time the next morning** (owner's decision, 7 Dec 2026; afternoon 12:00 and night 21:00 prayers are a separate task).
 
 ## 1. Pick today's prayer
 - Look at `days/*.json`. The next day number = highest `day` + 1.
@@ -10,7 +10,7 @@ Goal: every day, publish one new ~75–80s prayer video (YouTube video + Short, 
   Family, Favour, Breakthrough, Anxiety, Faith, Purpose, Rest, Courage, Restoration, Fresh Start, Hope.
 - Title is always **"Prayer for <Type>"** (e.g. "Prayer for Protection"). Never write "Day N" anywhere
   (not on screen, not on thumbnails, not in captions).
-- `bg`: 1 on odd days, 2 on even days.
+- Background (owner's decision, 7 Dec 2026): set `"bg_video"` to `"mountains"` when the POSTING date's `date.toordinal()` is odd and `"meadow"` when even (the afternoon prayer uses the other clip). `scripts/setup.sh` downloads both looping clips into `bg/`. Keep `bg` (1 odd day / 2 even day) only as the fallback if the clips can't be downloaded.
 - Choose a fitting Bible verse (KJV, quoted exactly — verify the wording) not used in the last 60 days.
 - Write an original prayer: 9–11 lines, ~120 words, each line ≤ 25 words, first person, warm, ends with
   "In Jesus' name I pray." (the script adds "Amen").
@@ -42,7 +42,7 @@ so the repo doesn't grow). Copy the two MP4s + `_thumbnail_16x9.jpg` there and p
 Check each URL returns HTTP 200 before scheduling (curl -sI may be blocked in the sandbox; Metricool will
 report an error if the URL is bad).
 
-## 6. Schedule in Metricool (brand 7942366), date = next day 06:30 Europe/London
+## 6. Schedule in Metricool (brand 7942366), date = next day 07:00 Europe/London
 - YouTube video: media = 16x9 mp4, videoThumbnailUrl = thumbnail jpg (drop it if Metricool returns
   VIDEO_THUMBNAIL_NOT_APPLICABLE), youtubeData {title, type "video", privacy "public", madeForKids false,
   category "NONPROFITS_ACTIVISM", tags}, text = YouTube description.
