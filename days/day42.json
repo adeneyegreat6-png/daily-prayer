@@ -1,0 +1,30 @@
+{
+  "day": 42,
+  "bg": 2,
+  "bg_video": "mountains",
+  "theme": "Hope Is Born",
+  "thumb_line1": "PRAYER FOR",
+  "thumb_line2": "HOPE",
+  "reference": "Luke 2:10–11",
+  "reference_spoken": "Luke, chapter two, verses ten and eleven.",
+  "translation": "KJV",
+  "verse": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+  "verse_spoken": [
+    "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+    "For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
+  ],
+  "prayer": [
+    "Father, I come to you this morning with a heart that needs fresh hope.",
+    "Thank you for the good tidings of great joy, that a Saviour has been born for me.",
+    "Where fear has settled in my heart, speak your gentle word again: fear not.",
+    "Lift my eyes from what is heavy and let me see the light of Jesus.",
+    "Fill the empty and weary places in me with the joy that only you can give.",
+    "Comfort everyone who feels alone today, and let them know your love has come near.",
+    "Help me to carry this hope to my family, my friends and every person I meet.",
+    "When the days ahead feel uncertain, remind me that Christ the Lord is with me.",
+    "Thank you that my hope does not rest on circumstances, but on your faithful promise.",
+    "In Jesus' name I pray."
+  ],
+  "prayer_type": "Prayer for Hope",
+  "thumb_sub": "Pray along with me"
+}
