@@ -1,0 +1,30 @@
+{
+  "day": 50,
+  "bg": 1,
+  "bg_video": "mountains",
+  "theme": "A Thankful Heart",
+  "thumb_line1": "PRAYER FOR",
+  "thumb_line2": "GRATITUDE",
+  "reference": "Psalm 100:4",
+  "reference_spoken": "Psalm one hundred, verse four.",
+  "translation": "KJV",
+  "verse": "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.",
+  "verse_spoken": [
+    "Enter into his gates with thanksgiving, and into his courts with praise.",
+    "Be thankful unto him, and bless his name."
+  ],
+  "prayer": [
+    "Heavenly Father, I come into your presence this morning with a thankful heart.",
+    "Thank you for the gift of a new day and the breath in my lungs.",
+    "Thank you for carrying me through last year, through every joy and every hard season.",
+    "Forgive me for the times I complained when I should have counted my blessings.",
+    "Open my eyes to see your goodness in the small things: a meal, a kind word, a quiet moment.",
+    "Teach me to give thanks in every circumstance, even before I see the answer.",
+    "Let gratitude push out worry, comparison and fear from my heart today.",
+    "Help me say thank you to the people you have placed in my life.",
+    "May my words and my work today bless your name.",
+    "In Jesus' name I pray."
+  ],
+  "prayer_type": "Prayer for Gratitude",
+  "thumb_sub": "Pray along with me"
+}
